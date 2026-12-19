@@ -1,37 +1,23 @@
-## Welcome to GitHub Pages
+# workspace
 
-You can use the [editor on GitHub](https://github.com/leemgs/workspace/edit/master/README.md) to maintain and preview the content for your website in Markdown files.
+임근식(Geunsik Lim)의 GitHub Pages **작업 공간** 랜딩 페이지입니다.
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+- **Live site:** https://leemgs.github.io/workspace/
 
-### Markdown
+## 구성
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+| 파일 | 설명 |
+| --- | --- |
+| `index.html` | Pretendard 폰트 · 라이트/다크 모드 · 반응형 대표 프로젝트 랜딩 페이지 |
+| `_config.yml` | GitHub Pages(Jekyll) 메타데이터 |
 
-```markdown
-Syntax highlighted code block
+## 연결된 프로젝트
 
-# Header 1
-## Header 2
-### Header 3
+- **전체 프로젝트 허브:** https://leemgs.github.io/github-projects/
+- **버킷리스트:** https://leemgs.github.io/bucket-list/
+- **생애설계 자문 포털:** https://leemgs.github.io/life-plan/
+- **My Memo:** https://leemgs.github.io/mymemo/
+- **주말농장 아지트:** https://leemgs.github.io/weekend-farm/
+- **Geunsik's Photorama:** https://leemgs.github.io/photorama/
 
-- Bulleted
-- List
-
-1. Numbered
-2. List
-
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
-```
-
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
-
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/leemgs/workspace/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://help.github.com/categories/github-pages-basics/) or [contact support](https://github.com/contact) and we’ll help you sort it out.
+새 공개 프로젝트가 추가되면 [github-projects](https://github.com/leemgs/github-projects)의 `docs/projects.json`과 이 페이지의 대표 프로젝트 카드를 함께 갱신합니다.

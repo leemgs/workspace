@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/repo-logo.svg" alt="workspace logo" width="100%">
+</p>
+
 # workspace
 
 임근식(Geunsik Lim)의 GitHub Pages **작업 공간** 랜딩 페이지입니다.
